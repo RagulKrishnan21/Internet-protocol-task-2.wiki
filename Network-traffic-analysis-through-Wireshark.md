@@ -171,6 +171,17 @@ b. Find the call-ID when the status of the call is ringing.
 
 ![Screenshot (78)](https://github.com/RagulKrishnan21/Internet-protocol-task-2/assets/140303514/a6460fcb-4772-4790-b4e1-f491a6a80f15)
 
+b. Geo locate all the endpoint of wireless devices.
+
+
+![Screenshot (84)](https://github.com/RagulKrishnan21/Internet-protocol-task-2/assets/140303514/617c2253-cd9c-496b-8569-3231ccd56473)
+
+![Screenshot (83)](https://github.com/RagulKrishnan21/Internet-protocol-task-2/assets/140303514/14453c21-9a2a-4f2f-bbc6-65babd5cc8a8)
+
+c. Analyze the protocol level information transfer between wireless devices.
+
+
+![Screenshot (85)](https://github.com/RagulKrishnan21/Internet-protocol-task-2/assets/140303514/22345ee8-f1dd-4300-9a1e-a678c82694af)
 
 
 
